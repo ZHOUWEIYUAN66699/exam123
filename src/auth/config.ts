@@ -9,6 +9,8 @@ import { getIsoTimestr } from "@/lib/time";
 import { getUuid } from "@/lib/hash";
 import { saveUser } from "@/services/user";
 import { handleSignInUser } from "./handler";
+import { findUserByEmailAndProvider } from "@/models/user";
+import { verifyPassword } from "@/lib/password";
 
 let providers: Provider[] = [];
 
@@ -86,6 +88,13 @@ if (
     GoogleProvider({
       clientId: process.env.AUTH_GOOGLE_ID,
       clientSecret: process.env.AUTH_GOOGLE_SECRET,
+      authorization: {
+        params: {
+          prompt: "consent",
+          access_type: "offline",
+          response_type: "code"
+        }
+      }
     })
   );
 }
@@ -100,6 +109,58 @@ if (
     GitHubProvider({
       clientId: process.env.AUTH_GITHUB_ID,
       clientSecret: process.env.AUTH_GITHUB_SECRET,
+    })
+  );
+}
+
+// Email/Password Auth
+if (process.env.NEXT_PUBLIC_AUTH_EMAIL_ENABLED === "true") {
+  providers.push(
+    CredentialsProvider({
+      id: "credentials",
+      name: "邮箱登录",
+      credentials: {
+        email: { label: "邮箱", type: "email" },
+        password: { label: "密码", type: "password" }
+      },
+      async authorize(credentials) {
+        if (!credentials?.email || !credentials?.password) {
+          return null;
+        }
+
+        try {
+          // 查找用户
+          const user = await findUserByEmailAndProvider(
+            credentials.email as string,
+            'email'
+          );
+
+          if (!user || !user.password_hash) {
+            return null;
+          }
+
+          // 验证密码
+          const isPasswordValid = await verifyPassword(
+            credentials.password as string,
+            user.password_hash
+          );
+
+          if (!isPasswordValid) {
+            return null;
+          }
+
+          // 返回用户信息
+          return {
+            id: user.uuid,
+            email: user.email,
+            name: user.nickname,
+            image: user.avatar_url,
+          };
+        } catch (error) {
+          console.error("Email auth error:", error);
+          return null;
+        }
+      }
     })
   );
 }

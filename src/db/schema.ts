@@ -29,6 +29,8 @@ export const users = pgTable(
     updated_at: timestamp({ withTimezone: true }),
     invited_by: varchar({ length: 255 }).notNull().default(""),
     is_affiliate: boolean().notNull().default(false),
+    password_hash: varchar({ length: 255 }), // 用于邮箱登录的密码哈希
+    email_verified: boolean().notNull().default(false), // 邮箱验证状态
   },
   (table) => [
     uniqueIndex("email_provider_unique_idx").on(

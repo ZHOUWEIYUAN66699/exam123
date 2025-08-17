@@ -1,6 +1,6 @@
 import { users } from "@/db/schema";
 import { db } from "@/db";
-import { desc, eq, gte, inArray } from "drizzle-orm";
+import { desc, eq, gte, inArray, and } from "drizzle-orm";
 
 export async function insertUser(
   data: typeof users.$inferInsert
@@ -133,4 +133,65 @@ export async function getUserCountByDate(
   });
 
   return dateCountMap;
+}
+
+// 邮箱登录相关函数
+
+export async function findUserByEmailAndProvider(
+  email: string,
+  provider: string
+): Promise<typeof users.$inferSelect | undefined> {
+  const [user] = await db()
+    .select()
+    .from(users)
+    .where(and(eq(users.email, email), eq(users.signin_provider, provider)))
+    .limit(1);
+
+  return user;
+}
+
+export async function createEmailUser(
+  email: string,
+  password_hash: string,
+  nickname?: string
+): Promise<typeof users.$inferSelect | undefined> {
+  const userData = {
+    uuid: crypto.randomUUID(),
+    email,
+    password_hash,
+    nickname: nickname || email.split('@')[0],
+    created_at: new Date(),
+    signin_type: 'credentials',
+    signin_provider: 'email',
+    email_verified: false,
+    locale: 'zh'
+  };
+
+  const [user] = await db().insert(users).values(userData).returning();
+  return user;
+}
+
+export async function updateUserPassword(
+  uuid: string,
+  password_hash: string
+): Promise<typeof users.$inferSelect | undefined> {
+  const [user] = await db()
+    .update(users)
+    .set({ password_hash, updated_at: new Date() })
+    .where(eq(users.uuid, uuid))
+    .returning();
+
+  return user;
+}
+
+export async function verifyUserEmail(
+  uuid: string
+): Promise<typeof users.$inferSelect | undefined> {
+  const [user] = await db()
+    .update(users)
+    .set({ email_verified: true, updated_at: new Date() })
+    .where(eq(users.uuid, uuid))
+    .returning();
+
+  return user;
 }

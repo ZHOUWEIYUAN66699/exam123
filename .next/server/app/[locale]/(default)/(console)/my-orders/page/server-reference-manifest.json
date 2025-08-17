@@ -1,0 +1,16 @@
+{
+  "node": {
+    "00f90277c61b762ab2c976d4c248b82fd101a22349": {
+      "workers": {
+        "app/[locale]/(default)/(console)/my-orders/page": {
+          "moduleId": "[project]/.next-internal/server/app/[locale]/(default)/(console)/my-orders/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/ip.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/[locale]/(default)/(console)/my-orders/page": "rsc"
+      }
+    }
+  },
+  "edge": {}
+}

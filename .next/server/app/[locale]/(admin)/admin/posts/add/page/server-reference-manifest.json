@@ -1,0 +1,27 @@
+{
+  "node": {
+    "00f90277c61b762ab2c976d4c248b82fd101a22349": {
+      "workers": {
+        "app/[locale]/(admin)/admin/posts/add/page": {
+          "moduleId": "[project]/.next-internal/server/app/[locale]/(admin)/admin/posts/add/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/ip.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/[locale]/(admin)/admin/posts/add/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/[locale]/(admin)/admin/posts/add/page": "rsc"
+      }
+    },
+    "60fc95346407638c827b0164afba91c880ac2601a5": {
+      "workers": {
+        "app/[locale]/(admin)/admin/posts/add/page": {
+          "moduleId": "[project]/.next-internal/server/app/[locale]/(admin)/admin/posts/add/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/ip.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/[locale]/(admin)/admin/posts/add/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/[locale]/(admin)/admin/posts/add/page": "rsc"
+      }
+    }
+  },
+  "edge": {}
+}

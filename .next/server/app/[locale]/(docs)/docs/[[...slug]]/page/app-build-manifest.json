@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "/[locale]/(docs)/docs/[[...slug]]/page": [
+      "static/chunks/src_app_globals_b805903d.css",
+      "static/chunks/da6fd_next_dist_d2e3bd57._.js",
+      "static/chunks/src_app_layout_tsx_30a28384._.js",
+      "static/chunks/src_8f3508ff._.js",
+      "static/chunks/6fba2_moment_8009fd80._.js",
+      "static/chunks/f8502_react-icons_si_index_mjs_761e5d12._.js",
+      "static/chunks/f8502_react-icons_lib_75f3372e._.js",
+      "static/chunks/node_modules__pnpm_b38a7c78._.js",
+      "static/chunks/src_app_[locale]_layout_tsx_4362214f._.js",
+      "static/chunks/[root of the server]__798c3c49._.js",
+      "static/chunks/9357a_fumadocs-ui_dist_d299a937._.js",
+      "static/chunks/8484d_tailwind-merge_dist_bundle-mjs_mjs_070f5205._.js",
+      "static/chunks/da6fd_next_8ad4ac81._.js",
+      "static/chunks/node_modules__pnpm_f7dc2d68._.js",
+      "static/chunks/src_app_[locale]_(docs)_style_145f37ad.css",
+      "static/chunks/src_app_[locale]_(docs)_layout_tsx_ffe1bb56._.js",
+      "static/chunks/node_modules__pnpm_cf826b27._.js",
+      "static/chunks/src_app_[locale]_(docs)_docs_[[___slug]]_page_tsx_5f00bf6d._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_848e33c4._.js",
+      "static/chunks/da6fd_next_dist_compiled_ab0507b4._.js",
+      "static/chunks/da6fd_next_dist_client_d3ce2996._.js",
+      "static/chunks/da6fd_next_dist_e2221061._.js",
+      "static/chunks/61dca_@swc_helpers_cjs_e27e0aca._.js",
+      "static/chunks/_e69f0d32._.js",
+      "static/chunks/_f3b9b16f._.js"
+    ]
+  }
+}
