@@ -938,7 +938,7 @@ module.exports = mod;
 
 var { g: global, __dirname } = __turbopack_context__;
 {
-/* __next_internal_action_entry_do_not_use__ {"00f90277c61b762ab2c976d4c248b82fd101a22349":"getClientIp"} */ __turbopack_context__.s({
+/* __next_internal_action_entry_do_not_use__ {"0045c23a6463e62b301528cedbe31fc7b31fdb5f98":"getClientIp"} */ __turbopack_context__.s({
     "getClientIp": (()=>getClientIp)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$2$2e$3_$40$opentelemetry$2b$api$40$1$2e$9$2e$0_react$2d$dom$40$19$2e$0$2e$0_react$40$19$2e$0$2e$0_$5f$react$40$19$2e$0$2e$0$2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.2.3_@opentelemetry+api@1.9.0_react-dom@19.0.0_react@19.0.0__react@19.0.0/node_modules/next/dist/build/webpack/loaders/next-flight-loader/server-reference.js [app-route] (ecmascript)");
@@ -959,7 +959,7 @@ async function /*#__TURBOPACK_DISABLE_EXPORT_MERGING__*/ getClientIp() {
 (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$2$2e$3_$40$opentelemetry$2b$api$40$1$2e$9$2e$0_react$2d$dom$40$19$2e$0$2e$0_react$40$19$2e$0$2e$0_$5f$react$40$19$2e$0$2e$0$2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$action$2d$validate$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["ensureServerEntryExports"])([
     getClientIp
 ]);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$2$2e$3_$40$opentelemetry$2b$api$40$1$2e$9$2e$0_react$2d$dom$40$19$2e$0$2e$0_react$40$19$2e$0$2e$0_$5f$react$40$19$2e$0$2e$0$2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["registerServerReference"])(getClientIp, "00f90277c61b762ab2c976d4c248b82fd101a22349", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$2$2e$3_$40$opentelemetry$2b$api$40$1$2e$9$2e$0_react$2d$dom$40$19$2e$0$2e$0_react$40$19$2e$0$2e$0_$5f$react$40$19$2e$0$2e$0$2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["registerServerReference"])(getClientIp, "0045c23a6463e62b301528cedbe31fc7b31fdb5f98", null);
 }}),
 "[project]/src/auth/handler.ts [app-route] (ecmascript)": ((__turbopack_context__) => {
 "use strict";
@@ -1435,47 +1435,47 @@ async function getPage(name, locale) {
             locale = "zh";
         }
         return await __turbopack_context__.f({
-            "@/i18n/pages/landing/en.json": {
-                id: ()=>"[project]/src/i18n/pages/landing/en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/landing/en.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/landing-en.json": {
+                id: ()=>"[project]/src/i18n/pages/landing-en.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/landing-en.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/landing/zh.json": {
-                id: ()=>"[project]/src/i18n/pages/landing/zh.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/landing/zh.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/landing-zh.json": {
+                id: ()=>"[project]/src/i18n/pages/landing-zh.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/landing-zh.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/pricing/en.json": {
-                id: ()=>"[project]/src/i18n/pages/pricing/en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing/en.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/pricing-en.json": {
+                id: ()=>"[project]/src/i18n/pages/pricing-en.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing-en.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/pricing/zh.json": {
-                id: ()=>"[project]/src/i18n/pages/pricing/zh.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing/zh.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/pricing-zh.json": {
+                id: ()=>"[project]/src/i18n/pages/pricing-zh.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing-zh.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/showcase/en.json": {
-                id: ()=>"[project]/src/i18n/pages/showcase/en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase/en.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/showcase-en.json": {
+                id: ()=>"[project]/src/i18n/pages/showcase-en.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase-en.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/showcase/zh.json": {
-                id: ()=>"[project]/src/i18n/pages/showcase/zh.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase/zh.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/showcase-zh.json": {
+                id: ()=>"[project]/src/i18n/pages/showcase-zh.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase-zh.json (json, async loader)")(__turbopack_context__.i)
             }
-        }).import(`@/i18n/pages/${name}/${locale.toLowerCase()}.json`).then((module)=>module.default);
+        }).import(`@/i18n/pages/${name}-${locale.toLowerCase()}.json`).then((module)=>module.default);
     } catch (error) {
-        console.warn(`Failed to load ${locale}.json, falling back to en.json`);
+        console.warn(`Failed to load ${name}-${locale}.json, falling back to ${name}-en.json`);
         return await __turbopack_context__.f({
-            "@/i18n/pages/landing/en.json": {
-                id: ()=>"[project]/src/i18n/pages/landing/en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/landing/en.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/landing-en.json": {
+                id: ()=>"[project]/src/i18n/pages/landing-en.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/landing-en.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/pricing/en.json": {
-                id: ()=>"[project]/src/i18n/pages/pricing/en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing/en.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/pricing-en.json": {
+                id: ()=>"[project]/src/i18n/pages/pricing-en.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing-en.json (json, async loader)")(__turbopack_context__.i)
             },
-            "@/i18n/pages/showcase/en.json": {
-                id: ()=>"[project]/src/i18n/pages/showcase/en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase/en.json (json, async loader)")(__turbopack_context__.i)
+            "@/i18n/pages/showcase-en.json": {
+                id: ()=>"[project]/src/i18n/pages/showcase-en.json (json, async loader)",
+                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase-en.json (json, async loader)")(__turbopack_context__.i)
             }
-        }).import(`@/i18n/pages/${name}/en.json`).then((module)=>module.default);
+        }).import(`@/i18n/pages/${name}-en.json`).then((module)=>module.default);
     }
 }
 }}),
@@ -1577,8 +1577,14 @@ class CreemClient {
         if (!apiKey) {
             apiKey = process.env.CREEM_API_KEY;
             if (!apiKey) {
+                console.error("Creem initialization failed: CREEM_API_KEY is not set");
                 throw new Error("CREEM_API_KEY is not set");
             }
+        }
+        // Validate API key format
+        if (!apiKey.startsWith("creem_")) {
+            console.error(`Creem initialization failed: Invalid API key format. Expected format: creem_*`);
+            throw new Error("Invalid Creem API key format");
         }
         this.config = {
             apiKey
@@ -1589,8 +1595,15 @@ class CreemClient {
                 env = ("TURBOPACK compile-time falsy", 0) ? ("TURBOPACK unreachable", undefined) : "test";
             }
         }
+        // Validate environment value
+        if (env !== "test" && env !== "production") {
+            console.error(`Creem initialization failed: Invalid environment '${env}'. Must be 'test' or 'production'`);
+            throw new Error(`Invalid Creem environment: ${env}`);
+        }
+        const serverURL = env === "production" ? "https://api.creem.io" : "https://test-api.creem.io";
+        console.log(`Initializing Creem client - Environment: ${env}, Server: ${serverURL}`);
         this.client = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$creem$40$0$2e$3$2e$37_zod$40$3$2e$24$2e$1$2f$node_modules$2f$creem$2f$dist$2f$esm$2f$sdk$2f$sdk$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["Creem"]({
-            serverURL: env === "production" ? "https://api.creem.io" : "https://test-api.creem.io"
+            serverURL
         });
     }
     creem() {
@@ -1648,14 +1661,15 @@ async function POST(req) {
             return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respErr"])("invalid pricing table");
         }
         const item = page.pricing.items.find((item)=>item.product_id === product_id);
-        if (!item || !item.amount || !item.interval || !item.currency) {
+        if (!item || item.amount === undefined || !item.interval || !item.currency) {
             return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respErr"])("invalid checkout params");
         }
         let { amount, interval, valid_months, credits, product_name } = item;
         if (![
             "year",
             "month",
-            "one-time"
+            "one-time",
+            "lifetime"
         ].includes(interval)) {
             return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respErr"])("invalid interval");
         }
@@ -1664,6 +1678,12 @@ async function POST(req) {
         }
         if (interval === "month" && valid_months !== 1) {
             return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respErr"])("invalid valid_months");
+        }
+        if (interval === "one-time" && valid_months !== 0) {
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respErr"])("invalid valid_months for one-time");
+        }
+        if (interval === "lifetime" && valid_months !== 9999) {
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respErr"])("invalid valid_months for lifetime");
         }
         if (currency === "cny") {
             if (!item.cn_amount) {
@@ -1725,6 +1745,15 @@ async function POST(req) {
             valid_months: valid_months
         };
         await (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$models$2f$order$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["insertOrder"])(order);
+        // Handle free plan
+        if (amount === 0) {
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$resp$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["respData"])({
+                order_no: order.order_no,
+                session_id: "free-plan",
+                checkout_url: `${("TURBOPACK compile-time value", "http://localhost:3000")}/my-orders`,
+                is_free: true
+            });
+        }
         const provider = process.env.PAY_PROVIDER || "stripe";
         if (provider === "creem") {
             // checkout with creem
@@ -1775,7 +1804,7 @@ async function stripeCheckout({ order, locale, cancel_url }) {
         ],
         allow_promotion_codes: true,
         metadata: {
-            project: ("TURBOPACK compile-time value", "ShipAny") || "",
+            project: ("TURBOPACK compile-time value", "ImagInFree") || "",
             product_name: order.product_name || "",
             order_no: order.order_no,
             user_email: order.user_email,
@@ -1817,20 +1846,22 @@ async function stripeCheckout({ order, locale, cancel_url }) {
     };
 }
 async function creemCheckout({ order, locale, cancel_url }) {
-    const client = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$integrations$2f$creem$2f$index$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["newCreemClient"])();
-    let products = process.env.CREEM_PRODUCTS || {};
-    if (typeof products === "string") {
-        products = JSON.parse(products);
-    }
-    console.log("creem products: ", products);
-    const product_id = products[order.product_id || ""] || "";
-    if (!product_id) {
-        throw new Error("invalid product_id");
-    }
-    const success_url = `${("TURBOPACK compile-time value", "http://localhost:3000")}/api/pay/callback/creem?locale=${locale}`;
-    const result = await client.creem().createCheckout({
-        xApiKey: client.apiKey(),
-        createCheckoutRequest: {
+    try {
+        console.log(`Starting Creem checkout for order: ${order.order_no}, product: ${order.product_id}`);
+        const client = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$integrations$2f$creem$2f$index$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["newCreemClient"])();
+        let products = process.env.CREEM_PRODUCTS || {};
+        if (typeof products === "string") {
+            products = JSON.parse(products);
+        }
+        console.log("Creem products config:", products);
+        const product_id = products[order.product_id || ""] || "";
+        if (!product_id) {
+            console.error(`Product mapping not found for: ${order.product_id}. Available products:`, Object.keys(products));
+            throw new Error(`Invalid product_id: ${order.product_id}. No Creem product mapping found.`);
+        }
+        console.log(`Mapped product_id ${order.product_id} to Creem product: ${product_id}`);
+        const success_url = `${("TURBOPACK compile-time value", "http://localhost:3000")}/api/pay/callback/creem?locale=${locale}`;
+        const checkoutRequest = {
             productId: product_id,
             requestId: order.order_no,
             customer: {
@@ -1838,22 +1869,41 @@ async function creemCheckout({ order, locale, cancel_url }) {
             },
             successUrl: success_url,
             metadata: {
-                project: ("TURBOPACK compile-time value", "ShipAny") || "",
+                project: ("TURBOPACK compile-time value", "ImagInFree") || "",
                 product_name: order.product_name || "",
                 order_no: order.order_no,
                 user_email: order.user_email,
                 credits: order.credits,
                 user_uuid: order.user_uuid
             }
-        }
-    });
-    // update order detail
-    await (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$models$2f$order$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["updateOrderSession"])(order.order_no, result.id, JSON.stringify(result));
-    return {
-        order_no: order.order_no,
-        session_id: result.id,
-        checkout_url: result.checkoutUrl
-    };
+        };
+        console.log("Creating Creem checkout with request:", {
+            ...checkoutRequest,
+            customer: {
+                email: "[REDACTED]"
+            }
+        });
+        const result = await client.creem().createCheckout({
+            xApiKey: client.apiKey(),
+            createCheckoutRequest: checkoutRequest
+        });
+        console.log(`Creem checkout created successfully: ${result.id}, URL: ${result.checkoutUrl}`);
+        // update order detail
+        await (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$models$2f$order$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["updateOrderSession"])(order.order_no, result.id, JSON.stringify(result));
+        return {
+            order_no: order.order_no,
+            session_id: result.id,
+            checkout_url: result.checkoutUrl
+        };
+    } catch (error) {
+        console.error("Creem checkout failed:", {
+            error: error.message,
+            order_no: order.order_no,
+            product_id: order.product_id,
+            stack: error.stack
+        });
+        throw new Error(`Creem checkout failed: ${error.message}`);
+    }
 }
 }}),
 

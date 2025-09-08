@@ -1,0 +1,594 @@
+{
+  "template": "shipany-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "ImagInFree",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ImagInFree"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Features",
+          "url": "/#feature",
+          "icon": "RiSparkling2Line"
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing",
+          "icon": "RiMoneyDollarCircleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Ship Any AI Startups in hours, not days",
+    "highlight_text": "Ship Any",
+    "description": "ImagInFree is a powerful AI image generation platform.<br/>Create stunning images with advanced AI models, multiple styles, and professional quality output.",
+    "announcement": {
+      "label": "2025",
+      "title": "🎉 Happy New Year",
+      "url": "/pricing"
+    },
+    "tip": "🎁 50% off before 2025",
+    "buttons": [
+      {
+        "title": "Get Started",
+        "icon": "RiFlashlightFill",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "Read Document",
+        "icon": "RiBookOpenLine",
+        "url": "https://docs.shipany.ai",
+        "target": "_blank",
+        "variant": "outline"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "ImagInFree is built on the shoulders of giants",
+    "items": [
+      {
+        "title": "Next.js",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "Next.js"
+        }
+      },
+      {
+        "title": "React",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "React"
+        }
+      },
+      {
+        "title": "TailwindCSS",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "TailwindCSS"
+        }
+      },
+      {
+        "title": "Shadcn/UI",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "Shadcn/UI"
+        }
+      },
+      {
+        "title": "Vercel",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "Vercel"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "What is ImagInFree",
+    "label": "Introduce",
+    "description": "ImagInFree is a powerful AI image generation platform. Built with advanced AI models to create stunning images with multiple styles and professional quality output.",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "items": [
+      {
+        "title": "Ready-to-use Templates",
+        "description": "Choose from dozens of production-ready AI SaaS templates to quickly start your project.",
+        "icon": "RiNextjsFill"
+      },
+      {
+        "title": "Infrastructure Setup",
+        "description": "Get instant access to scalable infrastructure with best practices built-in.",
+        "icon": "RiDatabase2Line"
+      },
+      {
+        "title": "Quick Deployment",
+        "description": "Deploy your AI SaaS application to production in hours, not days.",
+        "icon": "RiCloudyFill"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Why Choose ImagInFree",
+    "label": "Benefits",
+    "description": "Get everything you need to launch your AI startup - from ready-to-use templates to technical support.",
+    "items": [
+      {
+        "title": "Complete Framework",
+        "description": "Built on Next.js with authentication, payments, and AI integration - everything works out of the box.",
+        "icon": "RiNextjsFill",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "Rich Templates Library",
+        "description": "Choose from various AI SaaS templates to kickstart your project - chatbots, image generation, and more.",
+        "icon": "RiClapperboardAiLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "Technical Guidance",
+        "description": "Get dedicated support and join our developer community to ensure your successful launch.",
+        "icon": "RiCodeFill",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "How to Launch with ImagInFree",
+    "description": "Get your AI SaaS startup running in three simple steps:",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Get ImagInFree",
+        "description": "Buy ImagInFree with a one-time payment. Check your email for the code and documentation.",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "Start Your Project",
+        "description": "Read the documentation and clone the code of ImagInFree. Start building your AI SaaS startup.",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "Customize Your Project",
+        "description": "Modify the template with your data and contents. Specific AI functionality needs.",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "Deploy to Production",
+        "description": "Deploy your project to production with a few steps and start serving customers immediately.",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "Key Features of ImagInFree",
+    "description": "Everything you need to launch your AI SaaS startup quickly and efficiently.",
+    "items": [
+      {
+        "title": "Next.js Boilerplate",
+        "description": "Production-ready Next.js templates with SEO-friendly structure and i18n support.",
+        "icon": "RiNextjsFill"
+      },
+      {
+        "title": "Authentication & Payments",
+        "description": "Integrated Google OAuth, one-tap login, and Stripe payment processing.",
+        "icon": "RiKey2Fill"
+      },
+      {
+        "title": "Data Infrastructure",
+        "description": "Built-in Supabase integration for reliable and scalable data storage.",
+        "icon": "RiDatabase2Line"
+      },
+      {
+        "title": "One-Click Deployment",
+        "description": "Seamless deployment to Vercel or Cloudflare with automated setup.",
+        "icon": "RiCloudy2Fill"
+      },
+      {
+        "title": "Business Analytics",
+        "description": "Integrated Google Analytics and Search Console for tracking growth.",
+        "icon": "RiBarChart2Line"
+      },
+      {
+        "title": "AI-Ready Infrastructure",
+        "description": "Pre-configured AI integration with built-in credits system and API sales.",
+        "icon": "RiRobot2Line"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "Stats",
+    "title": "People Love ImagInFree",
+    "description": "for it's easy to use and fast to ship.",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "Trusted by",
+        "label": "99+",
+        "description": "Customers"
+      },
+      {
+        "title": "Built in",
+        "label": "20+",
+        "description": "Components"
+      },
+      {
+        "title": "Ship Fast in",
+        "label": "5",
+        "description": "Minutes"
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Testimonial",
+    "title": "What Users Say About ImagInFree",
+    "description": "Hear from developers and founders who launched their AI startups with ImagInFree.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "David Chen",
+        "label": "Founder of AIWallpaper.shop",
+        "description": "ImagInFree saved us months of development time. We launched our AI wallpaper business in just 2 days and got our first paying customer within a week!",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "Rachel Kim",
+        "label": "CTO at HeyBeauty.ai",
+        "description": "The pre-built AI infrastructure is a game-changer. We didn't have to worry about architecture - just focused on our AI beauty tech and went live fast.",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "Marcus Thompson",
+        "label": "Solo Developer",
+        "description": "As a solo developer, ImagInFree gave me everything I needed - auth, payments, AI integration, and beautiful UI. Launched my SaaS in a weekend!",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "Sofia Garcia",
+        "label": "CEO of Melodisco",
+        "description": "The templates are production-ready and highly customizable. We built our AI music platform in hours instead of months. Incredible time-to-market!",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "James Wilson",
+        "label": "Tech Lead at GPTs.works",
+        "description": "ImagInFree's infrastructure is rock-solid. We scaled from 0 to 10k users without touching the backend. Best investment for our AI startup.",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "Anna Zhang",
+        "label": "Startup Founder",
+        "description": "From idea to launch in 3 days! ImagInFree's templates and deployment tools made it possible to test our AI business concept incredibly fast.",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Frequently Asked Questions About AI Art Creation",
+    "description": "Discover the magic of AI-powered artistic creation. Have more questions? Contact our support team.",
+    "items": [
+      {
+        "title": "What makes our AI Art different from other AI image generators?",
+        "description": "Our AI Art platform is powered by advanced ChatGPT-4o and specialized models, delivering exceptional image quality and artistic accuracy. We focus on creating magical, Studio Ghibli-inspired artwork that captures the essence of hand-drawn animation with unprecedented detail and emotional depth."
+      },
+      {
+        "title": "What is the ChatGPT-4o model and how does it enhance creativity?",
+        "description": "ChatGPT-4o is OpenAI's most advanced multimodal AI model, capable of understanding both text and images with remarkable precision. This breakthrough technology enables our platform to generate breathtaking artwork that perfectly interprets your creative vision, bringing imagination to life with stunning realism."
+      },
+      {
+        "title": "What types of artistic styles can I create?",
+        "description": "Our platform supports an extensive range of artistic styles, from enchanting Studio Ghibli watercolors to modern digital art. Whether you're dreaming of whimsical fairy tale illustrations, cinematic landscapes, or character portraits, our AI transforms your ideas into masterpieces across multiple artistic traditions."
+      },
+      {
+        "title": "Do I need artistic skills or drawing experience?",
+        "description": "Absolutely not! Our AI democratizes art creation, allowing anyone to become a digital artist. Simply describe your vision in words, and our intelligent system will craft beautiful artwork for you. Whether you're a complete beginner or a professional designer, you can create stunning visuals effortlessly."
+      },
+      {
+        "title": "Can I use the generated images commercially and what about copyrights?",
+        "description": "Yes, you retain full commercial rights to all images you create on our platform. The artwork belongs entirely to you, allowing unlimited use in personal and commercial projects. We respect your creative ownership while ensuring all generated content is original and copyright-compliant."
+      },
+      {
+        "title": "How many images can I generate and what are the limits?",
+        "description": "Our flexible system offers generous daily generation limits, with premium plans providing unlimited creative freedom. Free users can explore our capabilities with daily allowances, while subscribers enjoy unrestricted access to fuel their artistic ambitions without constraints."
+      },
+      {
+        "title": "Can I upload multiple reference images for more complex creations?",
+        "description": "Absolutely! Our advanced AI supports multi-image input, allowing you to combine multiple reference photos, sketches, or inspiration images. This powerful feature enables incredibly sophisticated artwork creation, blending elements from various sources into cohesive, stunning compositions."
+      },
+      {
+        "title": "Is my creative content secure and private?",
+        "description": "Your privacy and creative security are our highest priorities. All prompts and generated artwork remain completely confidential and are never stored permanently on our servers. Your artistic creations and ideas are protected with enterprise-grade security, ensuring your creative process stays private."
+      },
+      {
+        "title": "Is the platform available on mobile devices?",
+        "description": "Yes! Our responsive web platform works seamlessly across all devices - desktop, tablet, and mobile. We're also developing a dedicated mobile app to provide an even more intuitive creative experience, bringing professional AI art generation to your fingertips anywhere, anytime."
+      },
+      {
+        "title": "What happens if image generation fails or I'm not satisfied?",
+        "description": "Your satisfaction is guaranteed. If any generation fails due to technical issues, your credits are automatically refunded. We maintain transparent processes and provide immediate support to ensure every creative session is successful and rewarding."
+      },
+      {
+        "title": "How can I write effective prompts for impressive results?",
+        "description": "Creating compelling artwork is effortless with our intelligent prompt enhancement system. Simply describe your vision naturally - our AI automatically optimizes your input for maximum artistic impact. We also provide expert guidance and examples to help you master the art of AI-assisted creativity."
+      },
+      {
+        "title": "Why do I see content policy warnings and how to avoid them?",
+        "description": "Our content policies ensure a safe, positive creative environment for all users. Warnings appear when prompts might violate guidelines regarding copyrighted characters, inappropriate content, or sensitive topics. Simply adjust your description to focus on original concepts, and our AI will help you create amazing, policy-compliant artwork."
+      }
+    ]
+  },
+  "pricing": {
+    "name": "pricing",
+    "label": "Pricing",
+    "title": "Choose Your Plan",
+    "description": "Choose the perfect credit package for your GTA style conversion needs and unlock unlimited creative possibilities",
+    "groups": [
+      {
+        "name": "monthly",
+        "title": "Monthly",
+        "is_featured": true
+      },
+      {
+        "name": "annually",
+        "title": "Annually"
+      }
+    ],
+    "items": [
+      {
+        "title": "Free",
+        "description": "Start your GTA creation journey",
+        "features": [
+          "10 credits per month (expires after 30 days)",
+          "Access to basic AI models",
+          "Standard definition output",
+          "Limited style options",
+          "Watermarked downloads",
+          "Community support",
+          "No commercial use"
+        ],
+        "interval": "one-time",
+        "amount": 0,
+        "currency": "USD",
+        "price": "$0",
+        "unit": "Forever",
+        "is_featured": false,
+        "button": {
+          "title": "Use Now",
+          "url": "/auth/signin",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "free-plan",
+        "product_name": "Free Plan",
+        "valid_months": 0,
+        "credits": 10,
+        "group": "monthly"
+      },
+      {
+        "title": "Trial",
+        "description": "Perfect starter pack for new users",
+        "features": [
+          "100 credits per month (expires after 30 days)",
+          "Access to basic AI models",
+          "Standard definition output",
+          "Email support",
+          "No watermark images",
+          "No commercial use",
+          "Credits expire after 30 days"
+        ],
+        "interval": "month",
+        "amount": 399,
+        "currency": "USD",
+        "price": "$3.99",
+        "unit": "/month",
+        "is_featured": false,
+        "button": {
+          "title": "Buy Now",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "trial-monthly",
+        "product_name": "Trial Monthly",
+        "valid_months": 1,
+        "credits": 100,
+        "group": "monthly"
+      },
+      {
+        "title": "Pro",
+        "description": "Ideal for content creators and small businesses",
+        "label": "Popular",
+        "features": [
+          "500 credits per month (expires after 30 days)",
+          "Priority processing queue",
+          "Batch image generation",
+          "Advanced style presets",
+          "Cloud image storage",
+          "API access",
+          "Priority customer support"
+        ],
+        "interval": "month",
+        "amount": 1099,
+        "currency": "USD",
+        "price": "$10.99",
+        "unit": "/month",
+        "is_featured": true,
+        "button": {
+          "title": "Buy Now",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro-monthly",
+        "product_name": "Pro Monthly",
+        "valid_months": 1,
+        "credits": 500,
+        "group": "monthly"
+      },
+      {
+        "title": "Ultra",
+        "description": "Perfect for agencies and large teams",
+        "features": [
+          "2000 credits per month (expires after 30 days)",
+          "Priority processing queue",
+          "Custom style training",
+          "High definition output",
+          "Commercial licensing",
+          "Priority customer support",
+          "Advanced style presets"
+        ],
+        "interval": "month",
+        "amount": 3490,
+        "currency": "USD",
+        "price": "$34.9",
+        "unit": "/month",
+        "is_featured": false,
+        "button": {
+          "title": "Buy Now",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "ultra-monthly",
+        "product_name": "Ultra Monthly",
+        "valid_months": 1,
+        "credits": 2000,
+        "group": "monthly"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Ship your first AI SaaS Startup",
+    "description": "Start from here, ship with ImagInFree.",
+    "buttons": [
+      {
+        "title": "Get ImagInFree",
+        "url": "https://shipany.ai",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      },
+      {
+        "title": "Read Document",
+        "url": "https://docs.shipany.ai",
+        "target": "_blank",
+        "variant": "outline"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "ImagInFree",
+      "description": "ImagInFree is a powerful AI image generation platform. Create stunning images with advanced AI models, multiple styles, and professional quality output.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ImagInFree"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • ImagInFree All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "About",
+          "children": [
+            {
+              "title": "Features",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "Pricing",
+              "url": "/#pricing",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "X",
+          "icon": "RiTwitterXFill",
+          "url": "https://x.com/shipanyai",
+          "target": "_blank"
+        },
+        {
+          "title": "Discord",
+          "icon": "RiDiscordFill",
+          "url": "https://discord.gg/nMp8CrKa",
+          "target": "_blank"
+        },
+        {
+          "title": "Email",
+          "icon": "RiMailLine",
+          "url": "mailto:support@shipany.ai",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

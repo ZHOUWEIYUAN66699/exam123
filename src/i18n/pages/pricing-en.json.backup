@@ -1,0 +1,135 @@
+{
+  "pricing": {
+    "name": "pricing",
+    "label": "Pricing",
+    "title": "Choose a Plan That's Right for You",
+    "description": "We offer flexible pricing plans to suit different needs and budgets, helping you create more exciting content",
+    "groups": [
+      {
+        "name": "monthly",
+        "title": "Monthly",
+        "is_featured": true
+      },
+      {
+        "name": "annually",
+        "title": "Annually"
+      }
+    ],
+    "items": [
+      {
+        "title": "Premium",
+        "description": "Basic package for individual users",
+        "features": [
+          "200 image generations per month",
+          "High-resolution image download",
+          "No ads",
+          "No watermark"
+        ],
+        "interval": "month",
+        "amount": 1000,
+        "currency": "USD",
+        "price": "$10",
+        "unit": "/month",
+        "is_featured": false,
+        "tip": "Save 20% with annual billing",
+        "button": {
+          "title": "Upgrade Plan",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium-monthly",
+        "product_name": "Premium Monthly",
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "Ultimate",
+        "description": "Full-featured unlimited package",
+        "label": "Most Popular",
+        "features": [
+          "500 image generations per month",
+          "Multi-to-multi generation (batch processing)",
+          "Multi-image generation support",
+          "High-resolution image download",
+          "Faster generation speed",
+          "Early access to new features",
+          "No ads",
+          "No watermark"
+        ],
+        "interval": "month",
+        "amount": 2000,
+        "currency": "USD",
+        "price": "$20",
+        "unit": "/month",
+        "is_featured": true,
+        "tip": "Save 20% with annual billing",
+        "button": {
+          "title": "Upgrade Plan",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "ultimate-monthly",
+        "product_name": "Ultimate Monthly",
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "Premium",
+        "description": "Basic package for individual users",
+        "features": [
+          "200 image generations per month",
+          "High-resolution image download",
+          "No ads",
+          "No watermark"
+        ],
+        "interval": "year",
+        "amount": 9600,
+        "currency": "USD",
+        "price": "$8",
+        "unit": "/month",
+        "is_featured": false,
+        "tip": "Save 20% with annual billing",
+        "button": {
+          "title": "Upgrade Plan",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium-annually",
+        "product_name": "Premium Annually",
+        "valid_months": 12,
+        "group": "annually"
+      },
+      {
+        "title": "Ultimate",
+        "description": "Full-featured unlimited package",
+        "label": "Most Popular",
+        "features": [
+          "500 image generations per month",
+          "Multi-to-multi generation (batch processing)",
+          "Multi-image generation support",
+          "High-resolution image download",
+          "Faster generation speed",
+          "Early access to new features",
+          "No ads",
+          "No watermark"
+        ],
+        "interval": "year",
+        "amount": 19200,
+        "currency": "USD",
+        "price": "$16",
+        "unit": "/month",
+        "is_featured": true,
+        "tip": "Save 20% with annual billing",
+        "button": {
+          "title": "Upgrade Plan",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "ultimate-annually",
+        "product_name": "Ultimate Annually",
+        "valid_months": 12,
+        "group": "annually"
+      }
+    ]
+  }
+}

@@ -16,8 +16,15 @@ export class CreemClient {
     if (!apiKey) {
       apiKey = process.env.CREEM_API_KEY;
       if (!apiKey) {
+        console.error("Creem initialization failed: CREEM_API_KEY is not set");
         throw new Error("CREEM_API_KEY is not set");
       }
+    }
+
+    // Validate API key format
+    if (!apiKey.startsWith("creem_")) {
+      console.error(`Creem initialization failed: Invalid API key format. Expected format: creem_*`);
+      throw new Error("Invalid Creem API key format");
     }
 
     this.config = {
@@ -31,11 +38,20 @@ export class CreemClient {
       }
     }
 
+    // Validate environment value
+    if (env !== "test" && env !== "production") {
+      console.error(`Creem initialization failed: Invalid environment '${env}'. Must be 'test' or 'production'`);
+      throw new Error(`Invalid Creem environment: ${env}`);
+    }
+
+    const serverURL = env === "production"
+      ? "https://api.creem.io"
+      : "https://test-api.creem.io";
+
+    console.log(`Initializing Creem client - Environment: ${env}, Server: ${serverURL}`);
+
     this.client = new Creem({
-      serverURL:
-        env === "production"
-          ? "https://api.creem.io"
-          : "https://test-api.creem.io",
+      serverURL,
     });
   }
 

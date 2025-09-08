@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["file:///Users/zhouweiyuan/Documents/GitHub/shipany-template-one-main/src/app/%5Blocale%5D/%28default%29/showcase/page.tsx"],"sourcesContent":["import Showcase from \"@/components/blocks/showcase\";\nimport { getShowcasePage } from \"@/services/page\";\n\nexport default async function ShowcasePage({\n  params,\n}: {\n  params: Promise<{ locale: string }>;\n}) {\n  const { locale } = await params;\n  const page = await getShowcasePage(locale);\n\n  return <>{page.showcase && <Showcase section={page.showcase} />}</>;\n}\n"],"names":[],"mappings":";;;;;;;;;AACA;;;;AAEe,eAAe,aAAa,EACzC,MAAM,EAGP;IACC,MAAM,EAAE,MAAM,EAAE,GAAG,MAAM;IACzB,MAAM,OAAO,MAAM,CAAA,GAAA,uHAAA,CAAA,kBAAe,AAAD,EAAE;IAEnC,qBAAO;kBAAG,KAAK,QAAQ,kBAAI,qZAAC;YAAS,SAAS,KAAK,QAAQ;;;;;;;AAC7D","debugId":null}}]
+}

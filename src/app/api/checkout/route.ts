@@ -37,13 +37,13 @@ export async function POST(req: Request) {
       (item: PricingItem) => item.product_id === product_id
     );
 
-    if (!item || !item.amount || !item.interval || !item.currency) {
+    if (!item || item.amount === undefined || !item.interval || !item.currency) {
       return respErr("invalid checkout params");
     }
 
     let { amount, interval, valid_months, credits, product_name } = item;
 
-    if (!["year", "month", "one-time"].includes(interval)) {
+    if (!["year", "month", "one-time", "lifetime"].includes(interval)) {
       return respErr("invalid interval");
     }
 
@@ -53,6 +53,14 @@ export async function POST(req: Request) {
 
     if (interval === "month" && valid_months !== 1) {
       return respErr("invalid valid_months");
+    }
+
+    if (interval === "one-time" && valid_months !== 0) {
+      return respErr("invalid valid_months for one-time");
+    }
+
+    if (interval === "lifetime" && valid_months !== 9999) {
+      return respErr("invalid valid_months for lifetime");
     }
 
     if (currency === "cny") {
@@ -126,6 +134,16 @@ export async function POST(req: Request) {
       valid_months: valid_months,
     };
     await insertOrder(order);
+
+    // Handle free plan
+    if (amount === 0) {
+      return respData({
+        order_no: order.order_no,
+        session_id: "free-plan",
+        checkout_url: `${process.env.NEXT_PUBLIC_WEB_URL}/my-orders`,
+        is_free: true
+      });
+    }
 
     const provider = process.env.PAY_PROVIDER || "stripe";
 
@@ -242,24 +260,28 @@ async function creemCheckout({
   locale: string;
   cancel_url: string;
 }) {
-  const client = newCreemClient();
+  try {
+    console.log(`Starting Creem checkout for order: ${order.order_no}, product: ${order.product_id}`);
+    
+    const client = newCreemClient();
 
-  let products = (process.env.CREEM_PRODUCTS as any) || {};
-  if (typeof products === "string") {
-    products = JSON.parse(products);
-  }
-  console.log("creem products: ", products);
+    let products = (process.env.CREEM_PRODUCTS as any) || {};
+    if (typeof products === "string") {
+      products = JSON.parse(products);
+    }
+    console.log("Creem products config:", products);
 
-  const product_id = products[order.product_id || ""] || "";
-  if (!product_id) {
-    throw new Error("invalid product_id");
-  }
+    const product_id = products[order.product_id || ""] || "";
+    if (!product_id) {
+      console.error(`Product mapping not found for: ${order.product_id}. Available products:`, Object.keys(products));
+      throw new Error(`Invalid product_id: ${order.product_id}. No Creem product mapping found.`);
+    }
 
-  const success_url = `${process.env.NEXT_PUBLIC_WEB_URL}/api/pay/callback/creem?locale=${locale}`;
+    console.log(`Mapped product_id ${order.product_id} to Creem product: ${product_id}`);
 
-  const result = await client.creem().createCheckout({
-    xApiKey: client.apiKey(),
-    createCheckoutRequest: {
+    const success_url = `${process.env.NEXT_PUBLIC_WEB_URL}/api/pay/callback/creem?locale=${locale}`;
+
+    const checkoutRequest = {
       productId: product_id,
       requestId: order.order_no,
       customer: {
@@ -274,15 +296,35 @@ async function creemCheckout({
         credits: order.credits,
         user_uuid: order.user_uuid,
       },
-    },
-  });
+    };
 
-  // update order detail
-  await updateOrderSession(order.order_no, result.id, JSON.stringify(result));
+    console.log("Creating Creem checkout with request:", {
+      ...checkoutRequest,
+      customer: { email: "[REDACTED]" }, // Hide email in logs
+    });
 
-  return {
-    order_no: order.order_no,
-    session_id: result.id,
-    checkout_url: result.checkoutUrl,
-  };
+    const result = await client.creem().createCheckout({
+      xApiKey: client.apiKey(),
+      createCheckoutRequest: checkoutRequest,
+    });
+
+    console.log(`Creem checkout created successfully: ${result.id}, URL: ${result.checkoutUrl}`);
+
+    // update order detail
+    await updateOrderSession(order.order_no, result.id, JSON.stringify(result));
+
+    return {
+      order_no: order.order_no,
+      session_id: result.id,
+      checkout_url: result.checkoutUrl,
+    };
+  } catch (error: any) {
+    console.error("Creem checkout failed:", {
+      error: error.message,
+      order_no: order.order_no,
+      product_id: order.product_id,
+      stack: error.stack,
+    });
+    throw new Error(`Creem checkout failed: ${error.message}`);
+  }
 }

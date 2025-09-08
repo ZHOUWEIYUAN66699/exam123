@@ -1,9 +1,8 @@
 {
-  "/[locale]/(default)/(console)/my-orders/page": "app/[locale]/(default)/(console)/my-orders/page.js",
   "/[locale]/(default)/page": "app/[locale]/(default)/page.js",
-  "/[locale]/(default)/pricing/page": "app/[locale]/(default)/pricing/page.js",
   "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
-  "/api/auth/login/route": "app/api/auth/login/route.js",
-  "/api/checkout/route": "app/api/checkout/route.js",
-  "/api/get-user-info/route": "app/api/get-user-info/route.js"
+  "/api/gen/route": "app/api/gen/route.js",
+  "/api/get-user-credits/route": "app/api/get-user-credits/route.js",
+  "/api/get-user-info/route": "app/api/get-user-info/route.js",
+  "/api/list-generated-images/route": "app/api/list-generated-images/route.js"
 }

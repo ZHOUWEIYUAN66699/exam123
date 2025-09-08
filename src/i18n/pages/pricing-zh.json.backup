@@ -1,0 +1,131 @@
+{
+  "pricing": {
+    "name": "pricing",
+    "label": "定价",
+    "title": "选择适合您的套餐",
+    "description": "我们提供灵活的定价计划，满足不同的需求和预算，帮助您创建更精彩的内容",
+    "groups": [
+      {
+        "name": "monthly",
+        "title": "月付",
+        "is_featured": true
+      },
+      {
+        "name": "annually",
+        "title": "年付"
+      }
+    ],
+    "items": [
+      {
+        "title": "高级版",
+        "description": "个人用户的基础套餐",
+        "features": [
+          "每月200次图像生成",
+          "高分辨率图像下载",
+          "无广告",
+          "无水印"
+        ],
+        "interval": "month",
+        "amount": 1000,
+        "currency": "USD",
+        "price": "$10",
+        "unit": "/月",
+        "is_featured": false,
+        "tip": "年付可节省20%",
+        "button": {
+          "title": "升级套餐",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium-monthly",
+        "product_name": "高级版月付",
+        "group": "monthly"
+      },
+      {
+        "title": "旗舰版",
+        "description": "功能完整的无限套餐",
+        "label": "最受欢迎",
+        "features": [
+          "每月500次图像生成",
+          "多图批量生成",
+          "多图生成支持",
+          "高分辨率图像下载",
+          "更快生成速度",
+          "新功能抢先体验",
+          "无广告",
+          "无水印"
+        ],
+        "interval": "month",
+        "amount": 2000,
+        "currency": "USD",
+        "price": "$20",
+        "unit": "/月",
+        "is_featured": true,
+        "tip": "年付可节省20%",
+        "button": {
+          "title": "升级套餐",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "ultimate-monthly",
+        "product_name": "旗舰版月付",
+        "group": "monthly"
+      },
+      {
+        "title": "高级版",
+        "description": "个人用户的基础套餐",
+        "features": [
+          "每月200次图像生成",
+          "高分辨率图像下载",
+          "无广告",
+          "无水印"
+        ],
+        "interval": "year",
+        "amount": 9600,
+        "currency": "USD",
+        "price": "$8",
+        "unit": "/月",
+        "is_featured": false,
+        "tip": "年付可节省20%",
+        "button": {
+          "title": "升级套餐",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium-annually",
+        "product_name": "高级版年付",
+        "group": "annually"
+      },
+      {
+        "title": "旗舰版",
+        "description": "功能完整的无限套餐",
+        "label": "最受欢迎",
+        "features": [
+          "每月500次图像生成",
+          "多图批量生成",
+          "多图生成支持",
+          "高分辨率图像下载",
+          "更快生成速度",
+          "新功能抢先体验",
+          "无广告",
+          "无水印"
+        ],
+        "interval": "year",
+        "amount": 19200,
+        "currency": "USD",
+        "price": "$16",
+        "unit": "/月",
+        "is_featured": true,
+        "tip": "年付可节省20%",
+        "button": {
+          "title": "升级套餐",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "ultimate-annually",
+        "product_name": "旗舰版年付",
+        "group": "annually"
+      }
+    ]
+  }
+}

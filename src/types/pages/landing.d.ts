@@ -25,6 +25,3 @@ export interface PricingPage {
   pricing?: Pricing;
 }
 
-export interface ShowcasePage {
-  showcase?: Section;
-}

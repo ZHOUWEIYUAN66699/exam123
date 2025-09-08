@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#1e293b"/>
+  <g transform="translate(50, 50)">
+    <rect x="0" y="0" width="20" height="20" fill="#ef4444"/>
+    <rect x="20" y="0" width="20" height="20" fill="#f97316"/>
+    <rect x="40" y="0" width="20" height="20" fill="#eab308"/>
+    <rect x="60" y="0" width="20" height="20" fill="#22c55e"/>
+    <rect x="80" y="0" width="20" height="20" fill="#3b82f6"/>
+    <rect x="0" y="20" width="20" height="20" fill="#8b5cf6"/>
+    <rect x="20" y="20" width="20" height="20" fill="#ec4899"/>
+    <rect x="40" y="20" width="20" height="20" fill="#06b6d4"/>
+    <rect x="60" y="20" width="20" height="20" fill="#84cc16"/>
+    <rect x="80" y="20" width="20" height="20" fill="#f59e0b"/>
+  </g>
+  <text x="100" y="170" text-anchor="middle" fill="#f1f5f9" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Pixel Art</text>
+</svg>

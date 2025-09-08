@@ -32,14 +32,46 @@ import { Menu } from "lucide-react";
 import SignToggle from "@/components/sign/toggle";
 import ThemeToggle from "@/components/theme/toggle";
 import { cn } from "@/lib/utils";
+import { useEffect, useState } from "react";
 
 export default function Header({ header }: { header: HeaderType }) {
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    // 确保初始状态为false
+    setIsScrolled(false);
+    
+    const handleScroll = () => {
+      const scrollTop = window.scrollY;
+      const shouldBeScrolled = scrollTop > 80;
+      console.log('Header state:', { 
+        scrollY: scrollTop, 
+        isScrolled: shouldBeScrolled, 
+        mode: shouldBeScrolled ? 'fixed/black' : 'absolute/transparent' 
+      });
+      setIsScrolled(shouldBeScrolled);
+    };
+    
+    // 立即检查一次当前滚动位置
+    handleScroll();
+    
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   if (header.disabled) {
     return null;
   }
 
   return (
-    <section className="py-3">
+    <section
+      className={cn(
+        "transition-all duration-500 ease-in-out z-50 w-full",
+        isScrolled
+          ? "fixed top-0 left-0 right-0 bg-black/90 backdrop-blur-md py-2 shadow-lg"
+          : "absolute top-0 left-0 right-0 bg-transparent py-3"
+      )}
+    >
       <div className="container">
         <nav className="hidden justify-between lg:flex">
           <div className="flex items-center gap-6">
@@ -55,7 +87,10 @@ export default function Header({ header }: { header: HeaderType }) {
                 />
               )}
               {header.brand?.title && (
-                <span className="text-xl text-primary font-bold">
+                <span className={cn(
+                  "text-xl font-bold transition-colors duration-500",
+                  isScrolled ? "text-white" : "text-white drop-shadow-lg"
+                )}>
                   {header.brand?.title || ""}
                 </span>
               )}
@@ -68,9 +103,15 @@ export default function Header({ header }: { header: HeaderType }) {
                       return (
                         <NavigationMenuItem
                           key={i}
-                          className="text-muted-foreground"
+                          className={cn(
+                            "transition-colors duration-500",
+                            isScrolled ? "text-white" : "text-white/90"
+                          )}
                         >
-                          <NavigationMenuTrigger>
+                          <NavigationMenuTrigger className={cn(
+                            "transition-colors duration-500",
+                            isScrolled ? "text-white hover:text-gray-200" : "text-white/90 hover:text-white drop-shadow-lg"
+                          )}>
                             {item.icon && (
                               <Icon
                                 name={item.icon}
@@ -119,7 +160,8 @@ export default function Header({ header }: { header: HeaderType }) {
                       <NavigationMenuItem key={i}>
                         <Link
                           className={cn(
-                            "text-muted-foreground",
+                            "transition-colors duration-500",
+                            isScrolled ? "text-white hover:text-gray-200" : "text-white/90 hover:text-white drop-shadow-lg",
                             navigationMenuTriggerStyle,
                             buttonVariants({
                               variant: "ghost",
@@ -181,14 +223,24 @@ export default function Header({ header }: { header: HeaderType }) {
                 />
               )}
               {header.brand?.title && (
-                <span className="text-xl font-bold">
+                <span className={cn(
+                  "text-xl font-bold transition-colors duration-500",
+                  isScrolled ? "text-white" : "text-white drop-shadow-lg"
+                )}>
                   {header.brand?.title || ""}
                 </span>
               )}
             </Link>
             <Sheet>
               <SheetTrigger asChild>
-                <Button variant="default" size="icon">
+                <Button
+                  variant={isScrolled ? "outline" : "ghost"}
+                  size="icon"
+                  className={cn(
+                    "transition-colors duration-500",
+                    isScrolled ? "border-white text-white hover:bg-white hover:text-black" : "text-white border-white/50 hover:bg-white/20 drop-shadow-lg"
+                  )}
+                >
                   <Menu className="size-4" />
                 </Button>
               </SheetTrigger>
