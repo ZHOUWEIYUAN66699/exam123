@@ -1417,17 +1417,13 @@ var { g: global, __dirname } = __turbopack_context__;
 __turbopack_context__.s({
     "getLandingPage": (()=>getLandingPage),
     "getPage": (()=>getPage),
-    "getPricingPage": (()=>getPricingPage),
-    "getShowcasePage": (()=>getShowcasePage)
+    "getPricingPage": (()=>getPricingPage)
 });
 async function getLandingPage(locale) {
     return await getPage("landing", locale);
 }
 async function getPricingPage(locale) {
     return await getPage("pricing", locale);
-}
-async function getShowcasePage(locale) {
-    return await getPage("showcase", locale);
 }
 async function getPage(name, locale) {
     try {
@@ -1450,14 +1446,6 @@ async function getPage(name, locale) {
             "@/i18n/pages/pricing-zh.json": {
                 id: ()=>"[project]/src/i18n/pages/pricing-zh.json (json, async loader)",
                 module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing-zh.json (json, async loader)")(__turbopack_context__.i)
-            },
-            "@/i18n/pages/showcase-en.json": {
-                id: ()=>"[project]/src/i18n/pages/showcase-en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase-en.json (json, async loader)")(__turbopack_context__.i)
-            },
-            "@/i18n/pages/showcase-zh.json": {
-                id: ()=>"[project]/src/i18n/pages/showcase-zh.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase-zh.json (json, async loader)")(__turbopack_context__.i)
             }
         }).import(`@/i18n/pages/${name}-${locale.toLowerCase()}.json`).then((module)=>module.default);
     } catch (error) {
@@ -1470,10 +1458,6 @@ async function getPage(name, locale) {
             "@/i18n/pages/pricing-en.json": {
                 id: ()=>"[project]/src/i18n/pages/pricing-en.json (json, async loader)",
                 module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/pricing-en.json (json, async loader)")(__turbopack_context__.i)
-            },
-            "@/i18n/pages/showcase-en.json": {
-                id: ()=>"[project]/src/i18n/pages/showcase-en.json (json, async loader)",
-                module: ()=>__turbopack_context__.r("[project]/src/i18n/pages/showcase-en.json (json, async loader)")(__turbopack_context__.i)
             }
         }).import(`@/i18n/pages/${name}-en.json`).then((module)=>module.default);
     }

@@ -1,6 +1,6 @@
 const CHUNK_PUBLIC_PATH = "server/app/api/checkout/route.js";
 const runtime = require("../../../chunks/[turbopack]_runtime.js");
-runtime.loadChunk("server/chunks/src_i18n_pages_668f9e65._.js");
+runtime.loadChunk("server/chunks/src_i18n_pages_20df2b4c._.js");
 runtime.loadChunk("server/chunks/[root of the server]__eff208b8._.js");
 runtime.loadChunk("server/chunks/da6fd_next_be28d9e6._.js");
 runtime.loadChunk("server/chunks/cdc56_drizzle-orm_0ddc834d._.js");

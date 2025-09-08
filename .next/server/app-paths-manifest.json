@@ -1,6 +1,7 @@
 {
   "/[locale]/(default)/page": "app/[locale]/(default)/page.js",
   "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/checkout/route": "app/api/checkout/route.js",
   "/api/gen/route": "app/api/gen/route.js",
   "/api/get-user-credits/route": "app/api/get-user-credits/route.js",
   "/api/get-user-info/route": "app/api/get-user-info/route.js",
